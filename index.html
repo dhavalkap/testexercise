@@ -1,3 +1,53 @@
-<html>
-<h1> This is my first page with GitHub Pages </h1> <p>Thanks GitHub!</p>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Calculator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <div class="calculator" role="application" aria-label="Calculator">
+      <div class="display" aria-live="polite">
+        <div class="history" id="history"></div>
+        <input id="display" class="display-input" type="text" inputmode="decimal" aria-label="Calculator display" value="0" readonly />
+      </div>
+      <div class="keys" id="keys">
+        <button data-action="clear" class="key key-ac">AC</button>
+        <button data-action="sign" class="key">±</button>
+        <button data-action="percent" class="key">%</button>
+        <button data-action="op" data-op="/" class="key key-op">÷</button>
+
+        <button class="key" data-digit="7">7</button>
+        <button class="key" data-digit="8">8</button>
+        <button class="key" data-digit="9">9</button>
+        <button data-action="op" data-op="*" class="key key-op">×</button>
+
+        <button class="key" data-digit="4">4</button>
+        <button class="key" data-digit="5">5</button>
+        <button class="key" data-digit="6">6</button>
+        <button data-action="op" data-op="-" class="key key-op">−</button>
+
+        <button class="key" data-digit="1">1</button>
+        <button class="key" data-digit="2">2</button>
+        <button class="key" data-digit="3">3</button>
+        <button data-action="op" data-op="+" class="key key-op">+</button>
+
+        <button class="key key-zero" data-digit="0">0</button>
+        <button class="key" data-action="dot">.</button>
+        <button class="key key-equals" data-action="equals">=</button>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <span>Calculator</span>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
 </html>
